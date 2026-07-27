@@ -1,0 +1,22 @@
+div{
+    display: flex;
+    justify-content: center;
+
+
+}
+div img{
+    width: 400px;
+    height: 300px;
+    border: 2px solid rgb(18, 17, 17);
+
+}
+body{
+    background-color: rgb(45, 2, 2);
+    background-size: cover;
+}
+h1{
+    text-align: center;
+    color: chartreuse;
+    text-decoration: solid;
+    text-transform: uppercase;
+}

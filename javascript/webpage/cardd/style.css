@@ -1,0 +1,54 @@
+*{
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, sans-serif;
+}
+
+h1{
+    margin: 20px;
+}
+
+#parent-container{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    padding: 20px;
+}
+
+#parent-container div{
+    border: 1px solid black;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    background-color: white;
+}
+
+#parent-container div h2{
+    margin-bottom: 10px;
+}
+
+#parent-container div h3{
+    margin: 15px 0 10px;
+}
+
+#parent-container div p{
+    margin: 8px 0;
+}
+
+#parent-container div img{
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin: 10px;
+}
+
+hr{
+    margin: 15px 0;
+    border: 1px solid #ddd;
+}

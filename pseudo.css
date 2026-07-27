@@ -1,0 +1,24 @@
+/* ul li:nth-child(n){
+    background-color: rgb(199, 123, 32);
+    color: blue;
+    border-style: groove;
+    border-width: 22px;
+    border-color: aquamarine;
+} */
+/* ul li:nth-child(2n){
+        background-color: rgb(199, 123, 32);
+    color: blue;
+    border-style: groove;
+    border-width: 22px;
+    border-color: aquamarine;
+
+} */
+ul li:nth-last-of-type(2){
+        background-color: rgb(199, 123, 32);
+    color: blue;
+    border-style: groove;
+    border-width: 22px;
+    border-color: aquamarine;
+
+}
+

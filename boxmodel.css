@@ -1,0 +1,16 @@
+span{
+    border-style: solid;
+    padding: 12px;
+    margin: 21px;
+    border-color: blue;
+    background-color: brown;
+    display:inline-block;
+}
+p{
+    border-style: solid;
+    padding: 12px;
+    margin: 21px;
+    border-color: blue;
+    background-color: brown;
+    display: inline-block;
+}

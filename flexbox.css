@@ -1,0 +1,44 @@
+#container{
+    height: 400px;
+    width: 600px;
+    /* border-radius: 50%; */
+    display: flex;
+    /* gap: 10px; */
+    /* flex-direction: column; */
+    /* colum k andr flex ki direction k liye use align itEM krtte haai */
+/* align-items: end; */
+/* align-items: center; */
+/* align-items: flex-start; */
+/* row k ander use krte h direction k liye justify content */
+flex-direction: row;
+/* justify-content: end; */
+justify-content: center;
+/* justify-content: space-around; */
+flex-wrap: wrap;
+/* align content use krte jb hum flexwrap use krte h kyuki usme space hota h usko remove krnr k liye */
+align-content: center;
+}
+div{
+    height: 100px;
+    width: 200px;
+    border: 2px solid black;
+    
+}
+#a{
+    background-color: aqua;
+    /* align-self: flex-end; */
+}
+#b{
+    background-color:rgb(126, 201, 41);
+    /* align-self: center; */
+}
+
+#c{
+    background-color: brown;
+}
+#d{
+    background-color: darkblue;
+}
+#e{
+    background-color: darkmagenta;
+}

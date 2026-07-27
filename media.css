@@ -1,0 +1,26 @@
+div{
+    height: 100px;
+    width: 100px;
+    background-color: blueviolet;
+}
+/* @media(width:600px){
+    div{
+    background-color: yellow;
+    }
+} */
+/* ab yha p max and min width concept ayega max ka width us max value tk color change hoga or min m min value tk vhi color rhega jse hi value min ko cross krege color chnge ho jyega */
+/* @media(max-width:400px){
+    div{
+        background-color: aqua;
+    }
+} */
+ @media(max-width:200px){
+    div{
+        background-color: aqua;
+    }
+}
+@media(min-width:401px) and (max-width:500px){
+    div{
+        background-color: brown;
+    }
+}

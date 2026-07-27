@@ -1,0 +1,19 @@
+#navbar{
+    height:60px;
+    background-color: black;
+    color: beige;
+    margin: 5px;
+    border-color: azure;
+    border-style: double;
+    
+}
+button{
+    background-color: rgb(255, 252, 240);
+}
+#logo{
+    color: orange;
+
+}
+a{
+    margin-right: 200px;
+}

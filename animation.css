@@ -1,0 +1,24 @@
+@keyframes yes{
+    from{
+        font-size: 20px;
+    }
+    to{
+        font-size: 40px;
+    }
+}
+p{
+    color: blue;
+    background-color: brown;
+    animation-name: yes;
+    animation-duration: 5s;
+    animation-timing-function: ease-out;
+    animation-iteration-count: 5;
+    animation-delay: 1s
+    
+  
+    
+
+}
+p:hover{
+    transform: translate(100px);
+}

@@ -1,0 +1,13 @@
+p{
+  
+    color: aquamarine;
+    /* background-image: url(https://static.vecteezy.com/system/resources/previews/007/523/322/non_2x/fresh-abstract-banner-background-with-text-space-vector.jpg); */
+    /* background-size: contain; */
+    /* background-size: cover; */
+    /* background-size: auto; */
+    background: linear-gradient(red,yellow);
+    background-attachment:scroll;
+    background-size: cover;
+    background-size: contain;
+
+}

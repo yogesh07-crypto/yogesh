@@ -1,0 +1,25 @@
+.model{
+    width: 100px;
+    height: 100px;
+    background-color: red;
+    margin: 25px;
+    padding: 25px;
+    display: inline-block;
+}
+.model1{
+    width: 100px;
+    height: 100px;
+    background-color: greenyellow;
+     margin: 25px;
+     padding: 25px;
+      display: inline-block;
+}
+.model2{
+    width: 100px;
+    height: 100px;
+    background-color: blue;
+     margin: 25px;
+     padding: 25px;
+      display: inline-block;
+}
+ 

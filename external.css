@@ -1,0 +1,22 @@
+p{
+    background-color: aqua;
+    color: brown;
+    border-style:solid;
+    border-color:rgb(29, 21, 21);
+    /* box-shadow: 22px 44px 5px yellowgreen; */
+
+    
+    border-width: 4px;
+}
+.bona{
+    background-color: blue;
+    color: chartreuse;
+    border-style: dotted;
+}
+#small{
+    background-color: coral;
+    color: black;
+    border-style: dashed;
+    
+
+}

@@ -1,0 +1,21 @@
+.navbar{
+
+    background-color: black;
+    height: 50px;
+  
+}
+a{
+    color: aliceblue;
+    margin-right: 70px;
+}
+.box{
+    background-color: black;
+    color: aliceblue;
+  
+    width: 100%;
+    
+   
+}
+div{
+    background-color: #232f3e;
+}
